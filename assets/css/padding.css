@@ -1,0 +1,73 @@
+body{
+        background-color: #111;
+        color: #eee;
+        font-family: Arial, sacimans-serif;
+        padding-top: 20px; /* cima */
+        padding-right: 20px; /* direita */
+        padding-bottom: 20px; /* baixo */
+        padding-left: 20px; /* esquerda */
+    }
+
+h1  {
+        background-color: #ff4757;
+        text-align: center;
+        padding: 20px; /* 20px em todos os lados cima, baixo, esquerda, direita */
+        color: #ffff;
+    
+    }
+
+h2  {
+        background-color: #1e90ff;
+        padding: 10px;
+        color: #ffff;
+    }
+
+h3  {
+        color: #ffa502;
+        padding: 5px;
+    }
+p   {
+        background-color: #2f3542;
+        padding: 15px;
+    }
+
+
+div {
+        background-color: #57606f;
+        padding: 35px;
+    }
+
+section {
+            background-color: #3742fa;
+            padding: 20px;
+        }
+
+ul  {
+        background-color: #2ed573;
+        padding: 20px;
+    }
+
+li  {
+        padding: 10px;
+    }
+
+button  {
+            background-color: #ff6b81;
+            color: #ffff;
+            padding: 15px 25px;
+            border: nome;
+        }
+
+/* Quando passar o mouse no botão troca o icone do mouse */
+button:hover    {
+                    cursor: pointer;
+                }
+
+input   {
+            padding: 10px;
+            width: 200px;
+        }
+
+hr  {
+        margin: 20px 0;
+    }
